@@ -1,0 +1,5 @@
+{
+  "name": "CobranzaAI",
+  "description": "Una aplicación inteligente de gestión de cobranzas y cuentas por cobrar. Administra clientes, registra pagos y utiliza Gemini AI para generar mensajes de cobro efectivos y profesionales.",
+  "requestFramePermissions": []
+}
